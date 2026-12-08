@@ -1,4 +1,4 @@
-﻿-- ==============================================================================
+-- ==============================================================================
 -- Netflix Global Streaming Performance Analytics (2021-2025)
 -- File: sql/01_schema.sql
 -- Star Schema Data Warehouse DDL for PostgreSQL 16

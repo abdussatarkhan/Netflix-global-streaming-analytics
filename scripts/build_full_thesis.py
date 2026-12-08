@@ -1059,14 +1059,14 @@ This project follows an iterative, six-stage engineering methodology:
 ### 2.1 Traditional Recommendation & Analytics Approaches
 Early collaborative filtering platforms (Resnick et al., 1994; Sarwar et al., 2001) established user-based and item-based neighborhood heuristics. Koren et al. (2009) formalized latent factor matrix factorization during the Netflix Prize competition, decomposing user-item interaction matrices $R \\in \\mathbb{R}^{|U| \\times |I|}$ into low-rank representations:
 $$\\hat{r}_{u,i} = \\mu + b_u + b_i + p_u^T q_i$$
-Despite strong accuracy on dense rating matrices, matrix factorization suffers catastrophically under extreme matrix sparsity ($>99\%$) and cannot generate recommendations for newly registered users or unrated items.
+Despite strong accuracy on dense rating matrices, matrix factorization suffers catastrophically under extreme matrix sparsity ($>99\\%$) and cannot generate recommendations for newly registered users or unrated items.
 
 Content-based filtering systems (Pazzani & Billsus, 2007) attempted to overcome interaction sparsity by evaluating item attributes using TF-IDF and bag-of-words tokenization. However, lexical representations cannot capture latent semantic synonymy or thematic depth (e.g., matching "dystopian time-travel" to "speculative sci-fi mystery").
 
 ### 2.2 Rise of Neural Vector & Dense Retrieval Systems
 The introduction of self-attention mechanisms in the Transformer architecture (Vaswani et al., 2017) and contextual language models (Devlin et al., 2018) revolutionized natural language processing. Reimers & Gurevych (2019) introduced Sentence-BERT (SBERT), utilizing siamese networks fine-tuned on cosine similarity to map arbitrary text into semantically meaningful dense vector spaces.
 
-To search over high-dimensional vector spaces efficiently, Malkov & Yashunin (2018) developed the Hierarchical Navigable Small World (HNSW) graph algorithm. HNSW constructs multi-layer geometric proximity graphs, achieving $O(\\log N)$ search complexity and $>98\%$ recall, dramatically outperforming inverted file (IVFFlat) structures that require periodic clustering retraining.
+To search over high-dimensional vector spaces efficiently, Malkov & Yashunin (2018) developed the Hierarchical Navigable Small World (HNSW) graph algorithm. HNSW constructs multi-layer geometric proximity graphs, achieving $O(\\log N)$ search complexity and $>98\\%$ recall, dramatically outperforming inverted file (IVFFlat) structures that require periodic clustering retraining.
 
 ### 2.3 Comparison with Similar Platforms & Baselines
 - **Decoupled Vector Databases (Pinecone, Milvus):** Provide specialized vector indexing but operate outside the primary relational database. Filtering on structured attributes (e.g., `release_year >= 2020`) requires two-phase network retrieval, introducing operational complexity and latency overhead.

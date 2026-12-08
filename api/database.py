@@ -1,4 +1,4 @@
-﻿"""
+"""
 Netflix Platform - Database Session & Connection Management
 SQLAlchemy engine initialization, connection pooling, and health checks.
 """

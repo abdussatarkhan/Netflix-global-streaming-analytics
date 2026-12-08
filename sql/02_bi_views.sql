@@ -1,4 +1,4 @@
-﻿-- ==============================================================================
+-- ==============================================================================
 -- Netflix Global Streaming Performance Analytics (2021-2025)
 -- File: sql/02_bi_views.sql
 -- 8 Production-Grade Analytical Views for Power BI & Executive Reporting

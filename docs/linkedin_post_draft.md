@@ -1,4 +1,4 @@
-﻿# LinkedIn Showcase Post Draft
+# LinkedIn Showcase Post Draft
 
 > **Tip:** Copy-paste this directly into your LinkedIn post when sharing your portfolio project, along with screenshots from `/screenshots` or a screen recording of `netflix_dashboard.html`!
 
