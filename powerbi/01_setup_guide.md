@@ -1,4 +1,4 @@
-﻿# Power BI Setup & Semantic Modeling Guide
+# Power BI Setup & Semantic Modeling Guide
 
 This guide walks you through building the **Netflix Global Streaming & Content Performance Analytics** semantic model in Power BI Desktop from scratch.
 

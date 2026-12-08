@@ -1,1 +1,1 @@
-﻿"""Netflix Platform REST API Package."""
+"""Netflix Platform REST API Package."""

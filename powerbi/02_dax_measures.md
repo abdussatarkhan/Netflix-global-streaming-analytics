@@ -1,4 +1,4 @@
-﻿# Production DAX Measures Reference (35+ Measures)
+# Production DAX Measures Reference (35+ Measures)
 
 Organized into 5 logical folders for clean enterprise semantic modeling.
 
